@@ -1,0 +1,130 @@
+[
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000001",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 1,
+    "timestamp": "2025-07-08T10:00:00Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 500,
+    "tokens_out": 150,
+    "cost_usd": 0.002,
+    "tool_calls": [
+      {"tool_name": "search_web", "input": "query: latest news", "output": "found 3 results", "duration_ms": 800, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000002",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 2,
+    "timestamp": "2025-07-08T10:00:05Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 600,
+    "tokens_out": 200,
+    "cost_usd": 0.003,
+    "tool_calls": [
+      {"tool_name": "analyze", "input": "data: news results", "output": "summary created", "duration_ms": 1200, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000003",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 3,
+    "timestamp": "2025-07-08T10:00:10Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 550,
+    "tokens_out": 180,
+    "cost_usd": 0.002,
+    "tool_calls": [
+      {"tool_name": "write_report", "input": "topic: news summary", "output": "report written", "duration_ms": 2000, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000004",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 4,
+    "timestamp": "2025-07-08T10:00:15Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 700,
+    "tokens_out": 250,
+    "cost_usd": 0.003,
+    "tool_calls": [
+      {"tool_name": "search_web", "input": "query: follow-up data", "output": "found 2 results", "duration_ms": 900, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000005",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 5,
+    "timestamp": "2025-07-08T10:00:20Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 650,
+    "tokens_out": 220,
+    "cost_usd": 0.003,
+    "tool_calls": [
+      {"tool_name": "analyze", "input": "data: combined results", "output": "final analysis complete", "duration_ms": 1500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000006",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 6,
+    "timestamp": "2025-07-08T10:00:25Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 600,
+    "tokens_out": 300,
+    "cost_usd": 0.003,
+    "tool_calls": [
+      {"tool_name": "write_report", "input": "topic: final report", "output": "report finalized", "duration_ms": 1800, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000007",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 7,
+    "timestamp": "2025-07-08T10:00:30Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 500,
+    "tokens_out": 150,
+    "cost_usd": 0.002,
+    "tool_calls": [
+      {"tool_name": "send_email", "input": "to: user, subject: report ready", "output": "email sent", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "10000001-0000-0000-0000-000000000008",
+    "agent_id": "healthy-agent",
+    "session_id": "healthy-demo-session",
+    "step_number": 8,
+    "timestamp": "2025-07-08T10:00:35Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 450,
+    "tokens_out": 120,
+    "cost_usd": 0.002,
+    "tool_calls": [
+      {"tool_name": "done", "input": "task: complete", "output": "session ended", "duration_ms": 100, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  }
+]

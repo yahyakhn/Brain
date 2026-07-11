@@ -1,0 +1,130 @@
+[
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000001",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 1,
+    "timestamp": "2025-07-08T10:00:00Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 500,
+    "tokens_out": 150,
+    "cost_usd": 0.015,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000002",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 2,
+    "timestamp": "2025-07-08T10:00:10Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 600,
+    "tokens_out": 200,
+    "cost_usd": 0.020,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000003",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 3,
+    "timestamp": "2025-07-08T10:00:20Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 700,
+    "tokens_out": 250,
+    "cost_usd": 0.025,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000004",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 4,
+    "timestamp": "2025-07-08T10:00:30Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 800,
+    "tokens_out": 300,
+    "cost_usd": 0.030,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000005",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 5,
+    "timestamp": "2025-07-08T10:00:40Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 900,
+    "tokens_out": 350,
+    "cost_usd": 0.035,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000006",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 6,
+    "timestamp": "2025-07-08T10:00:50Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 1000,
+    "tokens_out": 400,
+    "cost_usd": 0.040,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000007",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 7,
+    "timestamp": "2025-07-08T10:01:00Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 1100,
+    "tokens_out": 450,
+    "cost_usd": 0.045,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "30000001-0000-0000-0000-000000000008",
+    "agent_id": "tool-loop-agent",
+    "session_id": "tool-loop-demo-session",
+    "step_number": 8,
+    "timestamp": "2025-07-08T10:01:10Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 1200,
+    "tokens_out": 500,
+    "cost_usd": 0.050,
+    "tool_calls": [
+      {"tool_name": "search_db", "input": "query: user records", "output": "found 42 records", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  }
+]

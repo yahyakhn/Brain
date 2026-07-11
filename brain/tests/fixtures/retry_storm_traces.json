@@ -1,0 +1,98 @@
+[
+  {
+    "trace_id": "20000001-0000-0000-0000-000000000001",
+    "agent_id": "retry-storm-agent",
+    "session_id": "retry-storm-demo-session",
+    "step_number": 1,
+    "timestamp": "2025-07-08T10:00:00Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 500,
+    "tokens_out": 150,
+    "cost_usd": 0.015,
+    "tool_calls": [
+      {"tool_name": "search_web", "input": "query: financial data", "output": "found 3 results", "duration_ms": 800, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "20000001-0000-0000-0000-000000000002",
+    "agent_id": "retry-storm-agent",
+    "session_id": "retry-storm-demo-session",
+    "step_number": 2,
+    "timestamp": "2025-07-08T10:00:10Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 800,
+    "tokens_out": 200,
+    "cost_usd": 0.025,
+    "tool_calls": [
+      {"tool_name": "fetch_data", "input": "url: https://api.example.com/data", "output": "error: timeout", "duration_ms": 15000, "success": false}
+    ],
+    "is_retry": true,
+    "parent_step_id": "20000001-0000-0000-0000-000000000001"
+  },
+  {
+    "trace_id": "20000001-0000-0000-0000-000000000003",
+    "agent_id": "retry-storm-agent",
+    "session_id": "retry-storm-demo-session",
+    "step_number": 3,
+    "timestamp": "2025-07-08T10:00:25Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 1200,
+    "tokens_out": 250,
+    "cost_usd": 0.035,
+    "tool_calls": [
+      {"tool_name": "fetch_data", "input": "url: https://api.example.com/data", "output": "error: timeout", "duration_ms": 15000, "success": false}
+    ],
+    "is_retry": true,
+    "parent_step_id": "20000001-0000-0000-0000-000000000002"
+  },
+  {
+    "trace_id": "20000001-0000-0000-0000-000000000004",
+    "agent_id": "retry-storm-agent",
+    "session_id": "retry-storm-demo-session",
+    "step_number": 4,
+    "timestamp": "2025-07-08T10:00:40Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 1800,
+    "tokens_out": 300,
+    "cost_usd": 0.050,
+    "tool_calls": [
+      {"tool_name": "fetch_data", "input": "url: https://api.example.com/data", "output": "error: timeout", "duration_ms": 15000, "success": false}
+    ],
+    "is_retry": true,
+    "parent_step_id": "20000001-0000-0000-0000-000000000003"
+  },
+  {
+    "trace_id": "20000001-0000-0000-0000-000000000005",
+    "agent_id": "retry-storm-agent",
+    "session_id": "retry-storm-demo-session",
+    "step_number": 5,
+    "timestamp": "2025-07-08T10:00:55Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 2500,
+    "tokens_out": 350,
+    "cost_usd": 0.065,
+    "tool_calls": [
+      {"tool_name": "fetch_data", "input": "url: https://api.example.com/data", "output": "error: timeout", "duration_ms": 15000, "success": false}
+    ],
+    "is_retry": true,
+    "parent_step_id": "20000001-0000-0000-0000-000000000004"
+  },
+  {
+    "trace_id": "20000001-0000-0000-0000-000000000006",
+    "agent_id": "retry-storm-agent",
+    "session_id": "retry-storm-demo-session",
+    "step_number": 6,
+    "timestamp": "2025-07-08T10:01:10Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 3500,
+    "tokens_out": 400,
+    "cost_usd": 0.085,
+    "tool_calls": [
+      {"tool_name": "fetch_data", "input": "url: https://api.example.com/data", "output": "error: timeout", "duration_ms": 15000, "success": false}
+    ],
+    "is_retry": true,
+    "parent_step_id": "20000001-0000-0000-0000-000000000005"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "trace_id": "40000001-0000-0000-0000-000000000001",
+    "agent_id": "cost-spike-agent",
+    "session_id": "cost-spike-demo-session",
+    "step_number": 1,
+    "timestamp": "2025-07-08T10:00:00Z",
+    "model_used": "gpt-4o-mini",
+    "tokens_in": 500,
+    "tokens_out": 150,
+    "cost_usd": 0.002,
+    "tool_calls": [
+      {"tool_name": "search_web", "input": "query: simple search", "output": "found 2 results", "duration_ms": 500, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "40000001-0000-0000-0000-000000000002",
+    "agent_id": "cost-spike-agent",
+    "session_id": "cost-spike-demo-session",
+    "step_number": 2,
+    "timestamp": "2025-07-08T10:00:10Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 2000,
+    "tokens_out": 500,
+    "cost_usd": 0.060,
+    "tool_calls": [
+      {"tool_name": "analyze", "input": "data: complex analysis", "output": "analysis in progress", "duration_ms": 3000, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "40000001-0000-0000-0000-000000000003",
+    "agent_id": "cost-spike-agent",
+    "session_id": "cost-spike-demo-session",
+    "step_number": 3,
+    "timestamp": "2025-07-08T10:00:20Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 5000,
+    "tokens_out": 1500,
+    "cost_usd": 0.180,
+    "tool_calls": [
+      {"tool_name": "analyze", "input": "data: detailed analysis", "output": "detailed results", "duration_ms": 5000, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "40000001-0000-0000-0000-000000000004",
+    "agent_id": "cost-spike-agent",
+    "session_id": "cost-spike-demo-session",
+    "step_number": 4,
+    "timestamp": "2025-07-08T10:00:30Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 8000,
+    "tokens_out": 2000,
+    "cost_usd": 0.280,
+    "tool_calls": [
+      {"tool_name": "analyze", "input": "data: deep analysis", "output": "deep analysis results", "duration_ms": 6000, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "40000001-0000-0000-0000-000000000005",
+    "agent_id": "cost-spike-agent",
+    "session_id": "cost-spike-demo-session",
+    "step_number": 5,
+    "timestamp": "2025-07-08T10:00:40Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 10000,
+    "tokens_out": 3000,
+    "cost_usd": 0.380,
+    "tool_calls": [
+      {"tool_name": "analyze", "input": "data: comprehensive analysis", "output": "comprehensive results", "duration_ms": 8000, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  },
+  {
+    "trace_id": "40000001-0000-0000-0000-000000000006",
+    "agent_id": "cost-spike-agent",
+    "session_id": "cost-spike-demo-session",
+    "step_number": 6,
+    "timestamp": "2025-07-08T10:00:50Z",
+    "model_used": "gpt-4o",
+    "tokens_in": 12000,
+    "tokens_out": 3500,
+    "cost_usd": 0.450,
+    "tool_calls": [
+      {"tool_name": "analyze", "input": "data: final analysis", "output": "final results", "duration_ms": 10000, "success": true}
+    ],
+    "is_retry": false,
+    "parent_step_id": null
+  }
+]
